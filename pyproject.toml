@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Typed, async-first Python SDK for M-Pesa (Safaricom Daraja API)"
 readme = "README.md"
 license = "MIT"
-authors = ["daraja-sdk contributors"]
+authors = ["Nick Langat <nicksonlangat95@gmail.com>"]
 keywords = ["mpesa", "daraja", "safaricom", "payments", "kenya"]
 classifiers = [
     "Development Status :: 3 - Alpha",
